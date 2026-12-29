@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "MDA FabricCare",
+    "slug": "mda-fabriccare",
+    "version": "0.3.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "bundleIdentifier": "com.mda.fabriccare",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.mda.fabriccare"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Select a care label photo for MDA.",
+          "cameraPermission": "Take a care label photo with MDA.",
+          "microphonePermission": false
+        }
+      ]
+    ]
+  }
+}

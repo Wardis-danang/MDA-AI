@@ -1,0 +1,3 @@
+Copy your own RT-DETR Fast training checkpoint to this folder as best.pt.
+Epoch99.pth is the existing Zero-DCE checkpoint, not the laundry detector.
+No RT-DETR weights are included in this ZIP.

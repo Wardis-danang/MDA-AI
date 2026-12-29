@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+node_modules/
+Dataset/
+data/
+runs/
+storage/
+rescue/
+.env
+.env.*
+!.env.example
+*.pt
+*.pth
+*.zip
+*.pyc
